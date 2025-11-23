@@ -1,6 +1,6 @@
-### Install-Gpu-for-machine-learning
+# Install-Gpu-for-machine-learning
 
-# TensorFlow 2.10 was the last TensorFlow release that supported GPU on native-Windows
+TensorFlow 2.10 was the last TensorFlow release that supported GPU on native-Windows
 
 This guide explains how to **use this repository**, **create a virtual environment**, and **install all required GPU-compatible libraries**, including CUDA and cuDNN for TensorFlow 2.10 and PyTorch.
 
